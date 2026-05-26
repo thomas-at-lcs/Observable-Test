@@ -1,0 +1,10 @@
+---
+title: "Quarto + OJS tests"
+---
+
+This is a Quarto website. To learn more about Quarto websites visit the [Quarto website docs](https://quarto.org/docs/websites).
+
+Iteractivity is handled by Observable JS (OJS). To learn more about OJS visit the [Observable JS docs](https://quarto.org/docs/interactive/ojs/).
+
+Plots are made with Observable Plot. To learn more about Observable Plot visit the [Observable Plot docs](https://observablehq.com/plot/what-is-plot).
+

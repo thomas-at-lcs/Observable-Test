@@ -1,0 +1,193 @@
+"id","main","tooltip"
+NA,"Simulator overview",NA
+"ovw_p1","Surplus/Deficit - The boxes above show the General Fund surplus or deficit compared to a balanced budget.","It is calculated as the General Fund balance minus the required reserve."
+"ovw_p2","Baseline - The baseline simulation assumes:",NA
+"ovw_p2_b1","The enacted budget for FY 25-26","Adjustments can still be made in the FY 25-26 adjustments section."
+"ovw_p2_b2","The LCS forecast for future revenue, transfers, and economic conditions","Legislative Council Staff (LCS) produces a quarterly forecast that includes all of these amounts."
+"ovw_p2_b3","The introduced Long Bill and orbital package for FY 26-27","This includes JBC-approved placeholders for other legislation"
+"ovw_p2_b4","Various estimates for FY 27-28","Joint Budget Committee (JBC) staff and Legislative Council Staff (LCS) collaborated to produce plausible estimates for each major General Fund expenditure for FY 27-28."
+"ovw_p3","Adjust Assumptions - Use the sections on the left to adjust the baseline assumptions for future years. The surplus/deficit values automatically update to reflect changes.",NA
+NA,"Budget summary",NA
+"smr_p1","Current simulation - The most basic components of the General Fund budget are shown below. All values are in millions.",NA
+"smr_p1_b1","Revenue: all dollars added to the General Fund",NA
+"smr_p1_b2","Expenditures: all spending from the General Fund",NA
+"smr_p1_b3","Reserve: the balance left at the end of the fiscal year; state law sets a required reserve amount",NA
+"smr_p1_b4","Surplus/deficit: the reserve compared to the required reserve.",NA
+NA,"Revenue summary",NA
+"rev_p1","About - The General Fund takes in revenue from income taxes, sales and use taxes, and several smaller sources. Some of the revenue is diverted to other funds including the State Education Fund. For more information see the <a target=""_blank"" href=""https://content.leg.colorado.gov/agencies/legislative-council-staff/colorado-online-tax-handbook"">Online Tax Handbook</a>.","See the subsections for more information about each revenue source. Diversions happen because the law requires certain amounts of revenue to be transferred to funds with specific purposes."
+"rev_p2","Baseline - LCS forecast","LCS forecasts each source of revenue and each diversion. See the subsections for more details."
+NA,"Income tax",NA
+"itx_p1","About - Colorado collects a flat individual income tax (4.0% in 2025), and a flat corporate income tax (4.4% in 2025). This is the state's largest revenue source.",NA
+"itx_p2","Baseline - LCS forecast","LCS forecasts both individual and corporate income tax revenue based on historical and current tax collections along with other economic indicators."
+"itx_p3","Note - Changes here impact the State Education Fund (SEF) balance.","Some income tax revenue is diverted to the SEF. See the K-12 education section for more details."
+NA,"Sales, use, & excise tax",NA
+"stx_p1","About - Colorado collects a 2.9% tax on most sales in the state and various excise taxes on tobacco, marijuana, liquor, firearms, and ammunition. Most of the revenue from these taxes goes to the General Fund. For more information see the <a target=""_blank"" href=""https://content.leg.colorado.gov/agencies/legislative-council-staff/colorado-online-tax-handbook"">Online Tax Handbook</a>.","The sales and use taxes both have a rate of 2.9%. The use tax is designed to apply to any purchases that are not subject to the sales tax.
+<br><br>
+Much of the excise tax revenue is later transferred out to various cash funds."
+"stx_p2","Baseline - LCS forecast","LCS forecasts revenue from sales and use taxes and each of the excise taxes based on historical and current tax collections along with other economic indicators. The forecast for excise taxes cannot be adjusted due to its complexity."
+NA,"Other revenue",NA
+"orv_p1","About - Insurance premium tax, investment income, and several other sources provide additional General Fund revenue.",NA
+"orv_p2","Baseline - LCS forecast","LCS forecasts revenue from each of these other sources."
+NA,"Transfers in",NA
+"tfi_p1","About - There are several budget mechanisms that result in money being transferred into the General Fund. The total amount of these transfers can vary a lot from year to year.",NA
+"tfi_p2","Baseline - LCS forecast","LCS monitors the budget for situations where these transfers are expected and makes a forecast of the transfers."
+NA,"TABOR refunds",NA
+"tbr_p1","About - Colorado has a constitutional revenue limit, also known as the TABOR limit. Each year any revenue above the limit must be refunded to taxpayers. In some years TABOR refunds dramatically reduce available funds.","In years where revenue is greater than the TABOR limit, refunds to taxpayers are issued in the following fiscal year. Refunds are paid out of the General Fund.
+<br><br>
+State law specifies certain mechanisms for distributing the refunds, including paying local governments for property tax exemptions, providing a sales tax refund to taxpayers, and an income tax rate reduction."
+"tbr_p2","Baseline - LCS forecast","LCS forecasts all of the quantities needed to estimate how the TABOR limit impacts the budget. See the subsections for more details."
+"tbr_p3","Note - The TABOR refunds calculated here depend on revenue assumptions, assumptions about the TABOR limit, and expenditure assumptions.",NA
+NA,"TABOR limit",NA
+"tlm_p1","About - The TABOR limit is the state's constitutional revenue limit. It grows by inflation plus population each year.",NA
+"tlm_p2","Baseline - LCS forecast plus $20 million for one year","LCS calculates the TABOR limit based on the previous year's TABOR limit, the State Demographer's population forecast, and the LCS inflation forecast.
+<br><br>
+The temporary $20 million increase is due to a JBC assumption that the inflation rate will be 0.1% higher than the LCS forecasted rate.
+<br><br>
+In 26-27 the TABOR limit will be revised down by $124 million to correct a previous accounting error."
+"tlm_p3","Note - The TABOR limit calculated here depends on inflation assumptions. Changes here impact TABOR refund amounts.",NA
+NA,"Cash fund revenue",NA
+"cfr_p1","About - In addition to the General Fund, the state budget includes many cash funds with revenue of their own. Some cash fund revenue counts against the TABOR limit.",NA
+"cfr_p2","Baseline - LCS forecast","LCS forecasts the revenue subject to TABOR for all major cash funds based on actual tax collections, trends over time, changes in law, and economic conditions."
+"cfr_p3","Note - Changes here impact TABOR refund amounts.","In years where state revenue exceeds the TABOR limit, reducing cash fund revenue subject to TABOR can reduce the cost of TABOR refunds."
+NA,"General fund revenue",NA
+"ter_p1","About - Some General Fund revenue is exempt from TABOR, including several excise taxes, some investment income, and some small miscellaneous revenue sources. Normally, making revenue exempt from TABOR requires voter approval.",NA
+"ter_p2","Baseline - LCS forecast","LCS calculates General Fund revenue exempt from TABOR based on the revenue forecasts and current laws exempting revenue from TABOR."
+"ter_p3","Note - Exempt revenue calculated here depends on other revenue assumptions. Changes here impact TABOR refund amounts.","In years where state revenue exceeds the TABOR limit, making revenue exempt from TABOR can reduce the cost of TABOR refunds."
+NA,"Central expenditure summary",NA
+"cex_p1","About - Adjustments to state employee compensation (salary and benefits) and provider rates are set once. Those adjustments are then applied to all departments.",NA
+"cex_p2","Baseline - Various assumptions","Normally, salary increases come from JBC staff assumptions, health, life, and dental insurance are increased based on the 10-year average increase, other insurance and retirement benefits default to current law, and provider rates are assumed to stay flat."
+NA,"Salary",NA
+"sal_p1","About - Salary increases for many state employees across many departments are determined by a <a target=""_blank"" href=""https://drive.google.com/file/d/1lvkm04vAyAnbCWvvwB_AQYK-vGrspm08/view"">collective bargaining agreement</a> and implemented by the legislature.","Across the board salary changes are meant to account for cost of living changes.  Step pay is an additional adjustment meant to ensure each employee's pay doesn't fall behind a schedule of pay increases based on tenure. Departments have flexibility in how they actually distribute salary funding."
+"sal_p2","Baseline - Flat for FY 26-27","Normally the JBC staff assume the legislature will implement the across the board salary changes in the collective bargaining agreement and continue funding step pay. For 26-27 the Long Bill did not include across the board salary increases."
+"sal_p3","Note - Changes here impact insurance and retirement compensation costs and the expenditures of each department.",NA
+NA,"Insurance",NA
+"ins_p1","About - Compensation includes several types of insurance and other benefits but health/life/dental insurance is by far the most costly. The JBC decides how to adjust health/life/dental insurance spending and what percentage of costs will be paid by the state. Medicare, family and medical leave, and short-term disability are all calculated as a small percentage of salary.",NA
+"ins_p2","Baseline - JBC assumption","The JBC staff assume the legislature will accept the DPA recommendation for health insurance for the upcoming year. The same increase is assumed again for the out year."
+"ins_p3","Note - The other insurance amounts calculated here depend on salary assumptions. Changes here impact the expenditures of each department.",NA
+NA,"Retirement (PERA)",NA
+"per_p1","About - Colorado Public Employees Retirement Association (PERA) provides retirement and other benefits to state employees. PERA is funded in part by employee contributions and in part by employer contributions paid from the state budget.","The three components of PERA funding are standard state contributions, unfunded liability, and direct distributions."
+"per_p2","Baseline - JBC assumption","The JBC staff assume the legislature will accept the DPA recommendation for standard contributions (12.06% of salary) and that unfunded liability and direct distributions will continue according to current law (10% and 1.87% of salary, respectively)."
+"per_p3","Note - PERA amounts calculated here depend on salary assumptions. Changes here impact the expenditures of each department.",NA
+NA,"Provider rates",NA
+"rts_p1","About - Provider rates are the amounts the state pays providers for specific healthcare, social, corrections, and safety services.","All providers are assumed to get rates from the state's common policy. In practice, certain providers sometimes get exceptions with different rates."
+"rts_p2","Baseline - 2.0% decrease for Medicaid for FY 26-27","The FY 26-27 Long Bill include a 2% decrease for Medicaid provider rates. Otherwise provider rates are held flat."
+"rts_p3","Note - Changes here impact Medicaid, human services, and corrections expenditures.",NA
+NA,"Department expenditure summary",NA
+"dex_p1","About - Each department within the state government is partially supported by the General Fund.",NA
+"dex_p2","Baseline - Various assumptions","K-12 education costs are forecast by LCS based on current law, higher education costs are assumed to grow by the 10-year average change, and Medicaid costs are forecast by HCPF and adjusted by JBC staff.
+<br><br>
+All other departments are assumed to have the compensation and provider rate adjustments set in the central expenditures section. Normally their budgets are otherwise assumed to stay flat."
+NA,"K-12 education",NA
+"k12_p1","Funding amounts - Each Colorado school district receives a total funding amount determined through a formula in state law. Districts also receive funding for various categorical and other programs. For more information, see the <a target=""_blank"" href=""https://co-lcs.shinyapps.io/co_school_finance/"">school finance simulator tool</a>.",NA
+"k12_p2","Baseline - LCS forecast","The LCS K-12 enrollment forecast and the current formula are used to project K-12 expenditures."
+"k12_p3","Note - The formula funding calculated here depends on inflation assumptions.",NA
+"k12_p4","Funding sources - Funding comes from four sources: <ul>
+<li>Local taxes - set in the local taxes section</li>
+<li>State Public School Fund (SPSF) - an amount forecast by LCS</li>
+<li>General Fund (GF) - set below</li>
+<li>State Education Fund (SEF) - assumed to cover any remaining costs</li></ul>",NA
+"k12_p5","Baseline - $70 million decrease for FY 26-27, $216 million increase for FY 27-28","Aligned with the Long Bill, General Fund expenditures on K-12 education decrease by $70 million for FY 26-27. To keep the SEF balance positive, General Fund expenditures increase by $216 million in FY 27-28."
+"k12_p6","State Education Fund - SEF revenue and expenditures impact the fund's balance which must always remain positive.","SEF revenue mainly comes from income tax diversions so adjusting income tax revenue impacts the SEF here."
+"k12_p7","Note - The SEF balance calculated here depends on the selections above and on income tax and property tax assumptions.",NA
+"k12_p8","Summary - School districts across the state are funded primarily by local taxes, the SEF, and the General Fund. These major contributors and the total K-12 spending are highlighted in the chart.","The SPSF contributions and CDE's administrative costs also contribute to the total K-12 spending."
+NA,"Higher education",NA
+"hed_p1","About - Public higher education institutions receive funding from various sources, including state funding and tuition. Some institutions rely on state funding far more than others. For more details on that, see the <a target=""_blank"" href=""https://co-lcs.shinyapps.io/co_higher_ed_finance/"">higher education funding tool</a>.","State funding includes institution funding and financial aid for students.
+<br><br>
+Each year the JBC receives requests from the institutions and the governor regarding state funding and tuition changes to approve."
+"hed_p2","Baseline - Flat","Funding increases for higher education can vary a lot from year to year depending on the state budget situation. With the current budget difficulties it is assumed to be held flat."
+"hed_p3","Context - Tuition revenue doesn't directly impact the state's budget but it is shown here for context.","For simplicity, tuition revenue is assumed to grow by the 15-year average change, +5.8%. In reality, enrollment changes and JBC decisions about tuition rates have a big impact on tuition revenue."
+NA,"Medicaid (HCPF)",NA
+"med_p1","About - Within the Department of Health Care Policy and Financing (HCPF), Medicaid is by far the largest expense. It provides healthcare coverage for eligible individuals and families.","JBC staff can help estimate the dollar impact of changes to eligibility or benefits. Those changes can then be entered here as custom additions or subtractions."
+"med_p2","Baseline - HCPF forecast","For Medicaid, the HCPF forecast is assumed and adjusted to account for JBC decisions. The rest of HCPF is assumed to stay flat.
+<br><br>
+The JBC actions to date have lowered expected Medicaid costs by $157 million.
+<br><br>
+ You can find details about the forecast on the <a target=""_blank"" href=""https://hcpf.colorado.gov/"">HCPF website</a>."
+"med_p3","Note - The Medicaid expenditures calculated here depend on provider rate adjustments.",NA
+NA,"Human services",NA
+"dhs_p1","About - Within the Department of Human Services (CDHS), most funds are either used for behavioral health programs, child welfare programs, or public assistance (SNAP, TANF, etc.).",NA
+"dhs_p2","Baseline - Flat","Most of the CDHS budget changes come from staff compensation and provider rates. The rest of the budget is assumed to stay flat."
+"dhs_p3","Note - Staff compensation and provider rate changes are automatically reflected here.","If you select ""Flat"" or ""Custom,"" the compensation and provider rate adjustments are added.
+<br><br>
+If you select ""Inflation,"" compensation and provider rate changes are assumed to be included and nothing is added."
+NA,"Corrections",NA
+"cor_p1","About - The Department of Corrections (DOC) operates state prisons and related programs.","Much of DOC's costs are for employee compensation or prisoners' healthcare. Prison populations don't have much impact on spending, except when a prison is newly opened or closed."
+"cor_p2","Baseline - $51 million increase for one year","Normally most of the DOC budget changes come from staff compensation and provider rates. The DOC budget is assumed to increase temporarily by an additional $51 million to expand prison capacity."
+"cor_p3","Note - Staff compensation and provider rate changes are automatically reflected here.",NA
+NA,"Judicial",NA
+"jud_p1","About - The Judicial Branch includes state courts (trial, appeals, and supreme courts), public defense (public defenders and alternate defense counsel), probation, and various independent agencies.",NA
+"jud_p2","Baseline - Various increases","Normally most of Judicial's budget changes come from staff compensation. Starting in FY 26-27 there is new funding for additional judges, higher public defender caseloads, and various other tweaks."
+"jud_p3","Note - Staff compensation changes are automatically reflected here.","If you select ""Flat"" or ""Custom,"" the compensation and provider rate adjustments are added.
+<br><br>
+If you select ""10-year average,"" compensation and provider rate changes are assumed to be included and nothing is added."
+NA,"All other departments",NA
+"oth_p1","About - All other departments, including Early Childhood, Public Safety, Revenue, and Public Health and Environment, make up about 10% of General Fund spending.","See the download data page for spending amounts for each department.
+<br><br>
+The department of the Treasury is excluded from these numbers because most Treasury expenditures are accounted for separately."
+"oth_p2","Baseline - 4% decrease","Normally most departments' budget changes come from staff compensation and provider rates. For FY 26-27 the rest of their budgets are assumed to decrease by 4% to account for various cuts made by the JBC."
+"oth_p3","Note - Staff compensation and provider rate changes are automatically reflected here.","Further adjustments added here are reflected as other departments programs."
+NA,"Capital & transfers out summary",NA
+"cat_p1","About - Each year funds are transferred out of the General Fund to support capital projects, PERA, and various other funds.","Rebates and expenditures support the old age pension fund and various smaller programs."
+"cat_p2","Baseline - JBC assumptions & LCS forecast","JBC assumptions are used for capital transfers and the LCS forecast is used for rebates, expenditures, and other transfers."
+NA,"Capital transfers",NA
+"cap_p1","About - Capital construction and IT capital funds are used for major infrastructure, construction, renovation, and information technology projects across all state agencies.",NA
+"cap_p2","Baseline - JBC assumptions","The JBC produces plausible estimates for capital construction and IT capital based on the governor's request if available, recent trends, and the current budget situation."
+NA,"Other transfers out",NA
+"tou_p1","About - Every year funds are transferred out from the General Fund to PERA and various cash funds.","Other funds supported this way include some transportation funds, the Marijuana Tax Cash Fund, the 2020 Tax Holding Fund, and many others."
+"tou_p2","Baseline - LCS forecast","LCS monitors the budget and state law for situations where these transfers are required or expected and makes a forecast of the transfers."
+NA,"Inflation",NA
+"inf_p1","About - Inflation is a measure of the sustained increase in the prices of goods and services.",NA
+"inf_p2","Baseline - LCS forecast","The LCS forecast includes plausible inflation values based on a careful analysis of economic indicators."
+"inf_p3","Note - Changes here impact the calculations of the TABOR limit and the K-12 education funding amount.",NA
+NA,"Property taxes",NA
+"ptx_p1","About - The state doesn't collect property taxes, but property taxes collected by school districts partially offset the state's spending on K-12 education.",NA
+"ptx_p2","Baseline - LCS forecast","LCS forecasts property tax revenue based on the reassessment cycle, expected changes in property values, and tax rates in each district."
+"ptx_p3","Note - Changes here impact the State Education Fund balance. See the K-12 section for more information.",NA
+NA,"Reserve requirement",NA
+"rrq_p1","About - Current law requires 15% of General Fund appropriations to be held in reserve each year. The reserve is meant to help the state through a recession or budget crisis.","Changes to department budgets impact the required reserve. Transfers out, rebates, and TABOR refunds don't count as appropriations, so they don't impact the required reserve."
+"rrq_p2","Baseline - 13% for FY 26-27, 15% after",NA
+"rrq_p3","Note - The reserve amount calculated here depends on all of the budget assumptions used.",NA
+NA,"FY 25-26 adjustments",NA
+"pre_p1","About - A budget has already been enacted for the current fiscal year (FY 25-26) but adjustments to it can still be made through the supplemental process.",NA
+"pre_p2","Baseline - Current law","SB25-206 (the long bill) includes a complete budget for FY 25-26."
+"pre_p3","Units - Enter adjustments in millions of dollars.",NA
+NA,"About",NA
+"abt_p1","About - The Colorado Budget Explorer is an interactive tool for exploring how changes in budget assumptions impact forecasts of the General Fund balance.",NA
+"abt_p2","Release schedule - The tool gets major data updates quarterly, around the time of the LCS forecast. The last release was in March 2026 and includes the March forecast. The next major release is planned for late June 2026 and will include the June forecast. Minor adjustments and corrections may be released between major releases.",NA
+"abt_p3","Limitations - The tool does not provide an exact, authoritative calculation of Colorado's budget. This presentation of the budget uses many simplifications and approximations. The forecasts that appear here do not represent LCS expectations but instead they show plausible outcomes based on the assumptions a user populates in the tool. Some of the historical data is approximate. While the tool's calculations have been tested for accuracy, nothing presented here is considered official or exact.",NA
+"abt_p4","Contact - This tool is created and maintained by the economics team at Colorado's Legislative Council Staff (LCS). If you have questions, comments, or suggestions regarding the tool, please get in touch with us by email at lcs.economist@coleg.gov.",NA
+"abt_p5","Accessibility - If you encounter an accessibility barrier or require reasonable accommodation to access our content, please contact our ADA Coordinator using one of the methods listed at <a href=leg.colorado.gov/accessibility>leg.colorado.gov/accessibility</a>.",NA
+NA,"Version History",NA
+"vht_p1","<p>April 2026 (v0.6)</p>
+<ul>
+<li>Updated the baseline to reflect the introduced Long Bill for FY 26-27</li>
+<li>Minor data adjustments</li>
+</ul>
+<p>March 2026 (v0.5)</p>
+<ul>
+<li>Updated the data to reflect the LCS March forecast, scenario B</li>
+<li>Removed the governor's request</li>
+<li>Minor data adjustments</li>
+</ul>
+<p>January 2026 (v0.4)</p>
+<ul>
+<li>Updated the governor's request to include the supplemental budget request</li>
+<li>Improved header tiles</li>
+<li>Minor data adjustments</li>
+</ul>
+<p>December 2025 (v0.3)</p>
+<ul>
+<li>Initial public release</li>
+<li>Added December forecast data</li>
+<li>Added an option to load the governor's request</li>
+</ul>
+<p>November 2025 (v0.2)</p>
+<ul>
+<li>Second limited release</li>
+<li>Added November HCPF forecast data</li>
+</ul>
+<p>October 2025 (v0.1)</p>
+<ul>
+<li>Initial limited release</li>
+<li>Added LCS September forecast data</li>
+</ul>",NA

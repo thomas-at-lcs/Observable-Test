@@ -1,0 +1,94 @@
+---
+title: "Colorado Budget Example"
+---
+
+## General Fund obligations over time
+
+Use this dashboard to explore how each type of General Fund obligation has changed over time. 
+
+```{ojs}
+// Load the premade data
+data = FileAttachment("data/budget.json").json()
+```
+
+```{ojs}
+viewof selectedFields = Inputs.checkbox(
+  ["Total General Fund spending on K-12",
+   "Total higher education",
+   "Total HCPF",
+   "Total human services",
+   "Total corrections",
+   "Total judicial",
+   "Other departments total",
+   "Capital construction and IT capital",
+   "PERA direct distributions.1",
+   "Transfers out",
+   "TABOR refunds",
+   "Required rebates and expenditures",
+   "Property tax exemptions not covered by TABOR refunds"
+  ],
+  {
+    label: "Select General Fund obligation types:",
+    value: ["Total General Fund spending on K-12", "Total HCPF"]
+  }
+)
+```
+
+```{ojs}
+filtered_data = data.filter(d => selectedFields.includes(d.display_name))
+max_y = d3.max(filtered_data, d => d.value)
+
+years = [...new Set(data.map(d => d.year))]
+tableData = filtered_data
+  .reduce((acc, d) => {
+    let row = acc.find(r => r.display_name === d.display_name)
+    if (!row) {
+      row = { display_name: d.display_name }
+      acc.push(row)
+    }
+    row[d.year] = d.value
+    return acc
+  }, [])
+```
+
+```{ojs}
+{
+  const chart = Plot.plot({
+    //title: "Selected fields over time",
+    style: { fontSize: "14px" },
+    width: 800,
+    marginLeft: 60,
+    marginBottom: 50,
+    x: { label: "Fiscal year"},
+    y: { label: "Value (millions of dollars)", grid: true, domain: [0, max_y] },
+    color: { legend: true, label: "Field" },
+    marks: [
+      Plot.line(filtered_data, { x: "year", y: "value", stroke: "display_name", strokeWidth: 2 }),
+      Plot.line(filtered_data, { x: "year", y: "value", stroke: "display_name", strokeWidth: 12, strokeOpacity: 0 }),
+      Plot.dot(filtered_data, { x: "year", y: "value", stroke: "display_name", fill: "white", r: 4 }),
+      Plot.tip(filtered_data, Plot.pointer({ x: "year", y: "value", title: d => `${d.display_name}\nYear: ${d.year}\nValue: ${d.value}` }))
+    ]
+  })
+
+  chart.setAttribute("role", "img")
+  const t = document.createElementNS("http://www.w3.org/2000/svg", "title")
+  t.textContent = "Line chart showing " + selectedFields.join(", ") + " by fiscal year"
+  chart.prepend(t)
+
+  return chart
+}
+```
+
+```{ojs}
+Inputs.table(tableData, {
+  columns: ["display_name", ...years],
+  header: { display_name: "GF Obligation type" }
+})
+```
+All values in millions of dollars.
+
+<!-- ```{ojs}
+// data
+// selectedFields
+// filtered_data
+``` -->

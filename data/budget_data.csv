@@ -1,0 +1,160 @@
+"category","source","order","download_group","display_name","field_name","15-16","16-17","17-18","18-19","19-20","20-21","21-22","22-23","23-24","24-25","25-26","26-27","27-28"
+"revenue","GF base file",10,"Inflation & population","Inflation","inflation",1,1.012,1.040336,1.075707,1.104752,1.125742,1.1477,1.188337,1.283536,1.350474,1.3811347565538,1.41274837867741,1.44919728684729
+"revenue","GF base file",20,"Inflation & population","State population","population",5.339,5.44,5.533,5.61,5.689,5.757,5.772,5.811,5.839,5.877,5.956874307,6.01193667465675,6.02436334776327
+"revenue","GF base file",31,"Revenue breakdowns","Individual income tax","individual_income_tax",6526.5,6760.9,7577.2,8247,8644.9,9478.1,11717.8,10952.7,10044.2,9997.9,10150.1,11909.6,12838.8
+"revenue","GF base file",32,"Revenue breakdowns","Corporate income tax","corporate_income_tax",652.3,509.3,781.9,919.8,728.3,1183.7,1568.6,2366.7,2796.6,2619.5,1629.4,1741.8,1938
+"revenue","Calculation",30,"Revenue totals","Total income tax","total_income_tax",7178.8,7270.2,8359.1,9166.8,9373.2,10661.8,13286.4,13319.4,12840.8,12617.4,11779.5,13651.4,14776.8
+"revenue","GF base file",41,"Revenue breakdowns","Sales tax","sales_tax",2585.3,2727.7,2926,3054,3196,3418.1,4089,4301.6,4362.6,4441.1,4560.5,4712,4966.3
+"revenue","GF base file",42,"Revenue breakdowns","Use tax","use_tax",241.2,259.5,309.9,345.5,210.5,214.2,232.6,251.2,233.2,216.6,222.6,226.8,258.9
+"revenue","GF base file",311,"TABOR calculations","Excise taxes exempt from TABOR","exempt_excise_tax",67.3,98.3,168.2,193.2,245.5,337.2,466.7,454.9,402.8,433.9,438.3,445.6,478.8
+"revenue","GF base file",NA,"None","Excise taxes subject to TABOR","tabor_excise_tax",101.9,102.8,97.5,103.1,107,112.5,109,103.9,98.1,97.2,95.8,95.7,95.1
+"revenue","Calculation",43,"Revenue breakdowns","Excise taxes","excise_tax",169.2,201.1,265.7,296.3,352.5,449.7,575.7,558.8,500.9,531.1,534.1,541.3,573.9
+"revenue","Calculation",40,"Revenue totals","Total sales, use, and excise tax","total_sales_and_use_tax",2995.7,3188.3,3501.6,3695.8,3759,4082,4897.3,5111.6,5096.7,5188.8,5317.2,5480.1,5799.1
+"revenue","GF base file",50,"Revenue totals","Other revenue","other_revenue",319.4,357.2,480.2,394.7,382.5,440.9,507.8,793.3,850.1,885,1027.6,1020.3,1064.7
+"revenue","GF base file",60,"Revenue totals","Transfers in","transfers_in",24.8,44.8,98.6,38,248,336.8,71.3,53.5,93.3,519.9,614.9,135.8,47
+"revenue","GF base file",70,"Revenue diversions","Revenue diverted to the SEF","sef_diversions",522.6,540,617,692.8,646.7,874.6,993.5,1066.4,1209,1060.6,1004.1,1093.7,1180.4
+"revenue","GF base file",80,"Revenue diversions","Revenue diverted to kids matter fund","kids_matter_diversions",0,0,0,0,0,0,0,0,0,0,0,213.3,230.2
+"revenue","GF base file",90,"Revenue diversions","Revenue diverted to other funds","other_diversions",0,0,0,0,0,0,0,160,327,449.3,603.66,662.27,698.71
+"revenue","Calculation",NA,"None","Diverted income tax","total_diversions",522.6,540,617,692.8,646.7,874.6,993.5,1226.4,1536,1509.9,1607.76,1969.27,2109.31
+"revenue","Calculation",NA,"None","Retained income tax","retained_income_tax",6656.2,6730.2,7742.1,8474,8726.5,9787.2,12292.9,12093,11304.8,11107.5,10171.74,11682.13,12667.49
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"context","Comp History",101,"Compensation breakdowns","Base salary","comp_base_salary",873.1477,908.9326,923.0139,962.2253,1006.507,1103.346,1125.17,1181.558,1211.994,1358.47,1492.846,NA,NA
+"context","Calculation",NA,"None","Across the board salary change percentage","comp_across_the_board_pct",0.0162597347504895,0.00253578098090001,0.0289284159209303,0.0303291339356801,0.0309128699552015,0,0.0295377854013171,0.0269048324331095,0.0633685232765179,0.0271853629450779,0.0247394707826527,0,0.025
+"context","Comp History",102,"Compensation breakdowns","Across the board salary change","comp_across_the_board",14.19715,2.304854,26.70133,29.18346,31.11402,0,33.23503,31.78962,76.80227,36.9305,36.93222,NA,NA
+"context","Comp History",103,"Compensation breakdowns","Step pay salary change","comp_step_pay",0,0,0,0,0,0,0,0,0,57,8.7,11.3,11.3
+"context","Comp History",104,"Compensation breakdowns","Shift differential pay","comp_shift_differential",10,11,11,11,11,12,14,11,14,24,25,27.8,31.8
+"context","Calculation",100,"Compensation totals","Total salary","comp_total_salary",897.34485,922.237454,960.71523,1002.40876,1048.62102,1115.346,1172.40503,1224.34762,1302.79627,1476.4005,1563.47822,NA,NA
+"context","Comp History",111,"Compensation breakdowns","Health/life/dental insurance state cost","comp_state_health_life_dental",122,126,138,150,162,178,185,200,226,246,273,NA,NA
+"context","Calculation",112,"Compensation breakdowns","Health/life/dental insurance employee contribution","comp_employee_health_life_dental",16.6363636363636,17.1818181818182,18.8181818181818,20.4545454545455,22.0909090909091,24.2727272727273,25.2272727272727,27.2727272727273,30.8181818181818,33.5454545454545,37.2272727272727,NA,NA
+"context","Calculation",NA,"None","Health/life/dental insurance index","comp_health_life_dental_index",1,1.0327868852459,1.128024980484,1.21498150222313,1.29498150222313,1.39374693432189,1.43307277701852,1.5141538580996,1.6441538580996,1.73264943332084,1.84240553088182,2.06349419458764,2.31111349793815
+"context","Comp History",113,"Compensation breakdowns","Medicare","comp_medicare",13,13,14,15,15,16,17,19,19,22,23,NA,NA
+"context","Comp History",114,"Compensation breakdowns","Family and medical leave insurance (FAMLI)","comp_famli",0,0,0,0,0,7.4,0,0,5.6,6.7,7.1,NA,NA
+"context","Comp History",115,"Compensation breakdowns","Short-term disability","comp_disability",1.8,1.6,1.7,1.6,1.6,1.7,1.8,1.9,1.9,0,1.1,NA,NA
+"context","Calculation",110,"Compensation totals","Total insurance","comp_total_insurance",136.8,140.6,153.7,166.6,178.6,203.1,203.8,220.9,252.5,274.7,304.2,NA,NA
+"context","Comp History",121,"Compensation breakdowns","PERA standard contributions","comp_pera_standard",94,98,101,107,112,125,131,149,160,179,189,NA,NA
+"context","Comp History",122,"Compensation breakdowns","PERA unfunded liability contributions","comp_pera_unfunded_liability",75,85,93,97,102,110,116,123,129,149,157,NA,NA
+"context","Comp History",123,"Compensation breakdowns","PERA direct distributions","comp_pera_dd",0,0,0,0,28,32,31,31,4.7,33,33,33,33
+"context","Calculation",120,"Compensation totals","Total PERA","comp_total_pera",169,183,194,204,242,267,278,303,293.7,361,379,NA,NA
+"context","Calculation",130,"Compensation totals","Total compensation","comp_total",1203.14485,1245.837454,1308.41523,1373.00876,1469.22102,1585.446,1654.20503,1748.24762,1848.99627,2112.1005,2246.67822,NA,NA
+NA,NA,NA,"None","[intentionally blank]","comp_change",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"context","Greg or LCS staff",NA,"None","ARPA funds for human services","arpa_human_services",0,0,0,0,0,0,0,0,214,63.182,0,NA,NA
+"context","Greg or LCS staff",NA,"None","ARPA funds for corrections","arpa_corrections",0,0,0,0,0,0,0,0,495,324,0,NA,NA
+"context","Greg or LCS staff",NA,"None","ARPA funds for judicial","arpa_judicial",0,0,0,0,0,0,0,0,309,200,0,NA,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"context","JBC Staff",NA,"None","Provider rates changes","rates_index",1,1,1.01,1.02,1.03,1.02,1.05,1.07,1.1,1.12,1.14,1.16052,1.18140936
+"context","JBC Staff",141,"Provider rates","Medicaid provider rates","rates_hcpf",1769,1760,1213,1502,1675,1786,2112,2305,2061,2850,3315.8,NA,NA
+"context","JBC Staff",142,"Provider rates","Human services provider rates","rates_dhs",447.59,447.59,494.57,501.75,742.96,530.04,570.87,614.76,438.3,550.9,550.9,NA,NA
+"context","JBC Staff",143,"Provider rates","Corrections provider rates","rates_corrections",131.5230464,131.5230464,117.5443286,111.144541,117.115661,111.703284,100.719534,57.659019,125.5111993,97.292649,117.292649,NA,NA
+"context","Calculation",144,"Provider rates","All other provider rates","rates_other",74.8869536,63.8869536,68.8856714,61.105459,13.924339,87.256716,89.410466,73.580981,189.1888007,199.807351,184.007351,NA,NA
+"context","JBC Staff",140,"Provider rates","Total provider rates","rates_total",2423,2403,1894,2176,2549,2515,2873,3051,2814,3698,4168,NA,NA
+NA,NA,NA,"None","[intentionally blank]","rates_change",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"context","SEF model",160,"K-12 education calculations","School district tax collections","k12_property_tax",2259.786,2257.705,2507.348,2598.751,2977.176,3013.628,3280.192,3449.247,4178.81,4186.739,4633.28,4610.99,4655.55
+"context","SEF model",151,"K-12 education calculations","K-12 funding formula","k12_funding_formula",6239.564775,6372.82746,6627.917199,7067.336095,7605.978828,7238.343519,7989.16435,8439.302433,9174.031433,9778.950899,9998.06,10189.945565,10340.182
+"context","SEF model",152,"K-12 education calculations","Categorical K-12 spending","k12_categorical",286.082809,289.515803,297.622245,307.741402,337.514171,344.473378,361.362846,441.362846,497.957932,541.440659,559.213118,NA,NA
+"context","SEF model",153,"K-12 education calculations","Other K-12 programs for districts","k12_other_programs",172.967159,159.081678,157.449202,190.49181,145.598357,148.457831,215.561668,140.148829,265.155337,227.916086,181.491505,206.8577405,189.0968313
+"context","Calculation",150,"K-12 education calculations","Total K-12 spending on districts","k12_total_spending",6698.614743,6821.424941,7082.988646,7565.569307,8089.091356,7731.274728,8566.088864,9020.814108,9937.144702,10548.307644,10738.764623,NA,NA
+"context","Calculation",170,"K-12 education calculations","K-12 state spending from all sources","k12_state_spending",4438.828743,4563.719941,4575.640646,4966.818307,5111.915356,4717.646728,5285.896864,5571.567108,5758.334702,6361.568644,6105.484623,NA,NA
+"context","Calculation",211,"Department expenditure breakdowns","K-12 spending from the General Fund","k12_spending_from_gf",3441.060451,3732.980329,4034.199333,4063.68883,4330.189194,3916.718895,4204.61577,4402.453152,4402.453167,4402.452207,4552.457963,NA,NA
+"context","SEF model",180,"K-12 education calculations","K-12 spending from the SEF","k12_spending_from_sef",947.613443,774.045168,541.441313,760.458909,726.041386,627.109875,887.983,1056.183093,1060.103671,1884.670669,1482.359728,NA,NA
+"context","SEF model",190,"K-12 education calculations","K-12 spending from the SPSF","k12_spending_from_spsf",50.154849,56.694444,0,142.670568,55.684776,173.817958,193.298094,112.930863,295.777864,74.445768,70.666932,238.223,95.309
+"context","SEF model",200,"K-12 education calculations","SEF ending balance","k12_sef_end_balance",302.34972,102.183377,208.682224,176.016637,153.517696,553.657812,955.90784,1454.124377,1674.147022,1058.773,621.045,NA,NA
+"expenditure","Comp History",212,"Department expenditure breakdowns","CDE staff compensation","k12_comp",17.246664,18.868866,22.034053,21.573031,20.765866,22.428398,21.835345,23.422403,29.991363,31.324848,36.771044,NA,NA
+"expenditure","Calculation",213,"Department expenditure breakdowns","Other CDE spending","k12_other",20.0928850000003,13.0508049999992,15.1666140000005,30.8381390000008,62.8449400000006,70.6527070000007,67.7488850000004,74.5244449999978,278.155470000001,92.322945000001,80.7709930000011,NA,NA
+"expenditure","Approps History",210,"Department expenditure totals","Total General Fund spending on K-12","k12_total",3478.4,3764.9,4071.4,4116.1,4413.8,4009.8,4294.2,4500.4,4710.6,4526.1,4670,NA,NA
+"context","Calculation",NA,"None","K-12 spending including all state funds and local taxes","k12_overall_total",6735.954292,6853.344612,7120.189313,7617.980477,8172.702162,7824.355833,8655.673094,9118.760956,10245.291535,10671.955437,10856.30666,NA,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"expenditure","JBC Staff",NA,"None","Higher education tuition revenue","tuition",1975.18,2118.99,2247.33,2346.2,2430.04,2363.22,2415.83,2496.79,2641.71,2814.16,2942.71,3113.38718,3293.96363644
+"expenditure","JBC Staff",221,"Department expenditure breakdowns","Higher education state funding","higher_ed_institutions",840.33,841.7,862.82,962.68,1077.67,1004.24,1176.72,1302.59,1445.45,1590.64,1626.7,NA,NA
+"expenditure","Comp History",222,"Department expenditure breakdowns","CDHE staff compensation","higher_ed_comp",0.539223,0.24684,0.448341,0.483573,1.027527,2.826475,1.847993,3.281642,3.500403,9.21767,9.733987,NA,NA
+"expenditure","Calculation",223,"Department expenditure breakdowns","Other higher education","higher_ed_other",16.5307769999999,29.05316,31.6316589999999,40.4364270000001,32.8024729999999,42.933525,41.7320069999999,56.728358,108.649597,64.1423299999999,36.566013,NA,NA
+"expenditure","Approps History",220,"Department expenditure totals","Total higher education","higher_ed_total",857.4,871,894.9,1003.6,1111.5,1050,1220.3,1362.6,1557.6,1664,1673,NA,NA
+"context","Calculation",NA,"None","Total higher education funding and tuition","higher_ed_total_and_tuition",2832.58,2989.99,3142.23,3349.8,3541.54,3413.22,3636.13,3859.39,4199.31,4478.16,4615.71,NA,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"expenditure","JBC Staff",231,"Department expenditure breakdowns","Medicaid","hcpf_medicaid",2370.98,2415.7,2686.7,2830.1,2828.2,2556.6,2865.7,3452.3,4362,4998.6,5616,5965,6268.083
+"expenditure","Calculation",NA,"None","Medicaid provider rates","hcpf_rates",1769,1760,1213,1502,1675,1786,2112,2305,2061,2850,3315.8,NA,NA
+"expenditure","Calculation",NA,"None","Medicaid non provider rates","hcpf_medicaid_non_rates",601.98,655.7,1473.7,1328.1,1153.2,770.6,753.7,1147.3,2301,2148.6,2300.2,NA,NA
+"expenditure","Comp History",233,"Department expenditure breakdowns","HCPF staff compensation","hcpf_comp",13.811932,14.77225,16.186291,18.647956,19.713803,22.522099,23.732164,30.044711,36.086547,46.395612,48.072262,NA,NA
+"expenditure","Calculation",234,"Department expenditure breakdowns","Other HCPF","hcpf_other",115.708068,199.82775,130.013709,136.952044,153.186197,235.577901,178.567836,193.055289,223.013453,138.904387999999,87.927738,NA,NA
+"expenditure","Approps History",230,"Department expenditure totals","Total HCPF","hcpf_total",2500.5,2630.3,2832.9,2985.7,3001.1,2814.7,3068,3675.4,4621.1,5183.9,5752,NA,NA
+"context","HCPF forecast",NA,"None","Medicaid caseload","hcpf_caseload",1.297,1.346,1.315,1.261,1.219,1.405,1.562,1.72,1.39,1.209,1.272,NA,NA
+"context","HCPF forecast",NA,"None","Medicaid cost per case","hcpf_cost_per_case",4337,4125,4801,4769,5320,5854,5695,5752,5502,8564,8734,NA,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"expenditure","Calculation",NA,"None","Behavioral health staff compensation","dhs_behavior_comp",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,229.88964,NA,NA
+"expenditure","Calculation",NA,"None","Behavioral health provider rates","dhs_behavior_rates",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,166.78268,NA,NA
+"expenditure","Calculation",NA,"None","Behavioral health program costs","dhs_behavior_non",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,54.09168,NA,NA
+"expenditure","JBC Staff",241,"Department expenditure breakdowns","Behavioral health","dhs_behavior",189.121,189.121,199.57,237.959,256.621,258.223,287.198,342.333,276.585,439.668,450.764,NA,NA
+"expenditure","Calculation",NA,"None","Child welfare staff compensation","dhs_child_comp",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,109.2586,NA,NA
+"expenditure","Calculation",NA,"None","Child welfare provider rates","dhs_child_rates",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,316.84994,NA,NA
+"expenditure","Calculation",NA,"None","Child welfare program costs","dhs_child_non",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,120.18446,NA,NA
+"expenditure","JBC Staff",242,"Department expenditure breakdowns","Child welfare","dhs_child",372.491,372.491,387.271,412.719,425.321,417.492,448.984,462.535,492.602,530.886,546.293,NA,NA
+"expenditure","Calculation",NA,"None","Public assistance staff compensation","dhs_assistance_comp",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,9.60155,NA,NA
+"expenditure","Calculation",NA,"None","Public assistance provider rates","dhs_assistance_rates",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,45.26445,NA,NA
+"expenditure","Calculation",NA,"None","Public assistance program costs","dhs_assistance_non",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,82.299,NA,NA
+"expenditure","JBC Staff",243,"Department expenditure breakdowns","Public assistance (SNAP, TANF, and others)","dhs_assistance",148.998,148.998,168.414,189.839,195.014,250.323,232.46,137.452,132.816,141.245,137.165,NA,NA
+"expenditure","Calculation",NA,"None","Other DHS staff compensation","dhs_other_comp",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,-3.34262699999999,NA,NA
+"expenditure","Calculation",NA,"None","Other DHS provider rates","dhs_other_rates",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,22.0029299999999,NA,NA
+"expenditure","Calculation",NA,"None","Other DHS program costs","dhs_other_non",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,190.117697,NA,NA
+"expenditure","Calculation",244,"Department expenditure breakdowns","Other DHS","dhs_other",108.09,121.39,133.645,137.283,151.144,108.862,142.558,149.78,177.297,261.801,208.778,NA,NA
+"expenditure","Comp History",NA,"None","Human services staff compensation","dhs_comp",197.888199,199.540651,212.124871,238.96206,265.319882,286.564975,298.057797,314.927844,298.895241,329.358958,345.407163,NA,NA
+"expenditure","Calculation",NA,"None","Human services provider rates","dhs_rates",447.59,447.59,494.57,501.75,742.96,530.04,570.87,614.76,438.3,550.9,550.9,NA,NA
+"expenditure","Calculation",NA,"None","Human services program costs","dhs_non",173.221801,184.869349,182.205129,237.08794,19.8201179999999,218.295025,242.272203,162.412156,342.104759,493.341042,446.692837,NA,NA
+"expenditure","Approps History",240,"Department expenditure totals","Total human services","dhs_total",818.7,832,888.9,977.8,1028.1,1034.9,1111.2,1092.1,1079.3,1373.6,1343,NA,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"expenditure","Comp History",251,"Department expenditure breakdowns","Corrections staff compensation","corrections_comp",442.460567,440.599641,459.785805,451.524633,476.392055,508.431959,538.698932,537.047798,533.581997,605.259073,641.835663,NA,NA
+"expenditure","Calculation",252,"Department expenditure breakdowns","Corrections provider rates","corrections_rates",131.5230464,131.5230464,117.5443286,111.144541,117.115661,111.703284,100.719534,57.659019,125.5111993,97.292649,117.292649,NA,NA
+"expenditure","Calculation",253,"Department expenditure breakdowns","Corrections programs","corrections_other",189.8163866,178.9773126,200.9698664,266.430826,297.792284,221.864757,236.581534,329.493183,346.1068037,371.748278,361.871688,NA,NA
+"expenditure","Approps History",250,"Department expenditure totals","Total corrections","corrections_total",763.8,751.1,778.3,829.1,891.3,842,876,924.2,1005.2,1074.3,1121,NA,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"expenditure","Calculation",NA,"None","State courts staff compensation","judicial_courts_comp",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,350.55,NA,NA
+"expenditure","Calculation",NA,"None","State courts non-compensation","judicial_courts_non_comp",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,38.95,NA,NA
+"expenditure","JBC Staff",261,"Department expenditure breakdowns","State courts","judicial_courts",241.8,239.4,254.6,270.2,288.8,264,301.4,321.2,360.1,397.7,389.5,NA,NA
+"expenditure","Calculation",NA,"None","Public defense staff compensation","judicial_defense_comp",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,170.235,NA,NA
+"expenditure","Calculation",NA,"None","Public defense non-compensation","judicial_defense_non_comp",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,91.665,NA,NA
+"expenditure","JBC Staff",262,"Department expenditure breakdowns","Public defense","judicial_defense",117.6,118.4,124.4,140.7,150.3,155.4,160.6,180.3,213.4,243.3,261.9,NA,NA
+"expenditure","Calculation",NA,"None","Probation and other programs staff compensation","judicial_other_comp",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,144.094667,NA,NA
+"expenditure","Calculation",NA,"None","Probation and other programs non-compensation","judicial_other_non_comp",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,96.505333,NA,NA
+"expenditure","Calculation",263,"Department expenditure breakdowns","Probation and other programs","judicial_other",119.2,133.4,138.7,149.8,167,158.1,158.6,169.2,187,201.3,240.6,NA,NA
+"expenditure","Comp History",NA,"None","Judicial staff compensation","judicial_comp",353.783988,369.596835,389.231801,406.649506,435.87776,471.832501,490.352961,514.550943,544.988042,627.037877,664.879667,NA,NA
+"expenditure","Calculation",NA,"None","Judicial non-compensation","judicial_non_comp",124.816012,121.603165,128.468199,154.050494,170.22224,105.667499,130.247039,156.149057,215.511958,215.262123,227.120333,NA,NA
+"expenditure","Approps History",260,"Department expenditure totals","Total judicial","judicial_total",478.6,491.2,517.7,560.7,606.1,577.5,620.6,670.7,760.5,842.3,892,NA,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"expenditure","Calculation",271,"Department expenditure breakdowns","Other departments staff compensation","other_departments_comp",177.414277,202.212371,208.604068,235.168001,250.124127,270.839593,279.679838,324.972279,401.952677,463.506462,499.978433999999,NA,NA
+"expenditure","Calculation",272,"Department expenditure breakdowns","Other departments provider rates","other_departments_rates",74.8869536,63.8869536,68.8856714,61.105459,13.924339,87.256716,89.410466,73.580981,189.1888007,199.807351,184.007351,NA,NA
+"expenditure","Calculation",273,"Department expenditure breakdowns","Other departments programs","other_departments_other",206.1987694,210.2006754,222.2102606,291.02654,412.951534,371.903691,349.009696,633.94674,691.4585223,624.786187,541.014215000001,NA,NA
+"expenditure",NA,NA,"None","Other departments treasury","other_departments_treasury",7.9,2.9,19.2,29.4,3.1,22.3,2.4,122.4,110,108.4,105,NA,NA
+"expenditure","Approps History",270,"Department expenditure totals","Other departments total","other_departments_total",458.5,476.3,499.7,587.3,677,730,718.1,1032.5,1282.6,1288.1,1225,NA,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"expenditure","JBC Staff",280,"Transfers out & rebates","Capital construction","capital_construction",194.229,73.786,89.34,164.475,213.485,42.544,326.012,381.126,328.689,183.278,153.5,145.9,242.8
+"expenditure","JBC Staff",290,"Transfers out & rebates","IT capital","capital_it",76.9,10.697,22.744,15.907,19.809,0.445,27.991,122.725,63.914,70.811,20.5,7,16.5
+"expenditure","Calculation",NA,"None","Capital construction and IT capital","capital_total",271.129,84.483,112.084,180.382,233.294,42.989,354.003,503.851,392.603,254.089,174,NA,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"expenditure","GF base file",300,"Transfers out & rebates","PERA direct distributions","pera_dd",0,0,0,225,168.529,380,167.44,0,26.119,165.371,664.6,163.7,138.2
+"expenditure","GF base file",310,"Transfers out & rebates","Transfers out","transfers_out",359.7,269.1,312.9,739.8,551.2,1461.3,1445.8,1383.7,548.9,2001.59,498.7,513.7,613.8
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"other","Calculation",NA,"None","Adjusted salary","adjusted_salary",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,1563.47822,NA,NA
+"other","Calculation",NA,"None","Adjusted insurance","adjusted_insurance",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,304.2,NA,NA
+"other","Calculation",NA,"None","State insurance percentage","state_insurance_pct",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0.88,NA,NA
+"other","Calculation",NA,"None","Adjusted retirement benefits (PERA)","adjusted_pera",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,379,NA,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"other","GF base file",360,"TABOR calculations","Cash fund revenue subject to TABOR","cf_tabor_revenue",2927.1,2735.6,2304.2,2438,2244.2,2240,2665.9,2757.1,2797.2,2770.1,3043.7,2944.2,3030.8
+"other","GF base file",342,"TABOR calculations","Other revenue exempt from TABOR","exempt_other_revenue",0,0,0,0,0,0,0,79.6,42.6,63.9,50.4,45.2,42.8
+"other","Calculation",340,"TABOR calculations","General Fund revenue exempt from TABOR","total_exempt_revenue",67.3,98.3,168.2,193.2,245.5,337.2,466.7,534.5,445.4,497.8,488.7,490.8,521.6
+"other","GF base file",350,"TABOR calculations","General Fund revenue subject to TABOR","gf_tabor_revenue",9897.3,10156.1,11416.6,12350.4,12629.5,13929.8,17075.4,17463.6,16630.5,16693.1,16022.9,NA,NA
+"other","GF base file",370,"TABOR calculations","TABOR revenue limit","tabor_limit",12946.5,13327.8,13702.4,14360.1,14956.4,15644.3,16012.9,16657.3,18073.2,19153.4,19980.8,NA,NA
+"other","Calculation",NA,"None","General Fund revenue within the TABOR limit","gf_revenue_within_tabor_limit",9897.3,10156.1,11376.8,11918.7,12629.5,13381.9,13227.3,13785.3,14987.1,16387,16022.9,NA,NA
+"other","GF base file",380,"TABOR calculations","TABOR refunds","tabor_refunds",0,0,39.8,431.7,0,547.9,3848.1,3678.3,1643.4,306.1,0,276.4,1101.8
+"other","GF base file",NA,"None","Cigarette Rebate","cig_rebate",10.5,10.3,9.7,9.4,8.9,9.3,8.2,7.7,6.8,6.4,5,4.8,4.3
+"other","GF base file",330,"Transfers out & rebates","Required rebates and expenditures","rebates",154.1,148.7,158.4,143.4,145.7,137.9,149.6,168.6,188.7,187.4,159.2,158.7,156
+"other","GF base file",NA,"None","Property tax exemptions","property_tax_exemptions",127.1,136.4,132.3,145.9,151.2,157.9,162.1,163.7,453,173.1,186.19,202.8,205.32
+"other","GF base file",320,"Transfers out & rebates","Property tax exemptions not covered by TABOR refunds","property_tax_exemptions_paid",127.1,136.4,132.3,106.4,0,157.9,0,0.1,53.2,0,0,202.8,0
+"other","GF base file",390,"Reserve calculations","Total revenue","total_revenue",9996.2,10320.6,11822.5,12602.6,13116,14646.8,17769.3,18051.6,17344.8,17701.2,16738.6,18379.9,19269.79
+"other","Calculation",NA,"None","Budget expenditures","budget_expenditures",0,10424.7,11175.6,12425.6,12778.9,12779.2,13990.6,15348.9,15227.4,18279.5,18195.2,NA,NA
+"other","GF base file",400,"Reserve calculations","Total expenditures","total_expenditures",10189.7,10424.7,11215.4,12857.3,12778.9,13327.1,17838.7,19027.2,16870.8,18585.6,18195.2,NA,NA
+"other","GF base file",410,"Reserve calculations","General Fund ending balance","gf_end_balance",512.7,614.5,1366,1262.6,1825.7,3181.5,3203.2,2427.4,3153.5,2408.4,951.9,NA,NA
+"other","GF base file",401,"Reserve calculations","General Fund appropriations","gf_appropriations",9335.6,9786,10459.9,11258.7,11868.5,10979.1,12041.2,13308.1,13818.6,15621.8,16698.5,NA,NA
+"other","GF base file",450,"Reserve calculations","Reserve requirement as a percentage of appropriations","reserve_requirement_percentage",0.05,0.06,0.065,0.07,0.0307,0.0286,0.134,0.15,0.15,0.15,0.15,0.15,0.15
+"other","GF base file",420,"Reserve calculations","Statutory reserve requirement","reserve_requirement",466,587.1,678,814.2,364.4,314,1613.5,1996.2,2031.5,2358.5,2463.5,NA,NA
+"other","GF base file",430,"Reserve calculations","Excess reserve","excess_reserve",46.7,27.4,688,448.3,1461.4,2867.5,1589.7,431.2,1122,49.9,-1011.7,NA,NA
+"other","Calculation",440,"Reserve calculations","Reserve as a percentage of appropriations","reserve_percentage",0.0549188054329663,0.0627937870427141,0.130593982734061,0.112144386119179,0.153827358132873,0.289777850643495,0.266019998006843,0.182400192364049,0.228206909527738,0.154169173846804,0.0570051202203791,NA,NA
